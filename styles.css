@@ -197,7 +197,7 @@ a:hover { text-decoration: underline; }
   padding: 1.25rem;
 }
 .info-block h3 { margin: 0 0 0.5rem; font-size: 1rem; color: var(--color-accent); }
-.info-block p { margin: 0; color: var(--color-muted); }
+.info-block p { margin: 0; color: var(--color-muted); word-break: break-word; overflow-wrap: anywhere; font-size: 0.95rem; }
 .visit-ctas { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 
 /* ---------- Footer ---------- */
