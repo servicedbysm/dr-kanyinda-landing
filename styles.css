@@ -222,7 +222,7 @@ a:hover { text-decoration: underline; }
   .hero { padding: 3.5rem 0 3rem; }
   .section { padding: 3.5rem 0; }
   .brand-name { font-size: 0.95rem; }
-  .header-actions .btn-ghost { display: none; }
+  .header-actions .btn-ghost { display: none; }\n  .info-grid { grid-template-columns: 1fr; }
 }
 
 /* Respect reduced motion */
