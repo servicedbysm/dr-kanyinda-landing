@@ -142,7 +142,7 @@ a:hover { text-decoration: underline; }
 }
 .narrow h2 { text-align: left; }
 
-/* ---------- Photo placeholder ---------- */\n.photo-placeholder {\n  width: 100%;\n  max-width: 320px;\n  aspect-ratio: 3 / 4;\n  margin: 0 auto 1.5rem;\n  border-radius: var(--radius-lg);\n  background: var(--color-soft);\n  border: 1px dashed var(--color-border);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  color: var(--color-muted);\n  font-size: 0.9rem;\n  text-align: center;\n  padding: 1rem;\n}\n\n/* ---------- About ---------- */
+/* ---------- Photo placeholder ---------- */\n.about-photo {\n  width: 100%;\n  max-width: 320px;\n  border-radius: var(--radius-lg);\n  margin: 0 auto 1.5rem;\n  display: block;\n  object-fit: cover;\n  aspect-ratio: 3 / 4;\n}\n\n/* ---------- About ---------- */
 .about p { color: var(--color-text); margin: 0 0 1rem; }
 .credentials {
   list-style: none;
