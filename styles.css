@@ -180,7 +180,7 @@ a:hover { text-decoration: underline; }
   transition: transform 0.2s ease;
 }
 .service-card:hover { transform: translateY(-3px); }
-.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.service-img {\n  width: 100%;\n  height: 160px;\n  object-fit: cover;\n  border-radius: var(--radius);\n  margin-bottom: 0.75rem;\n}\n.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
 .service-card p { margin: 0; color: var(--color-muted); font-size: 0.95rem; }
 
 /* ---------- Visit ---------- */
