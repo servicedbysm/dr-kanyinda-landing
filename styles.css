@@ -183,7 +183,7 @@ a:hover { text-decoration: underline; }
 .service-img {\n  width: 100%;\n  height: 160px;\n  object-fit: cover;\n  border-radius: var(--radius);\n  margin-bottom: 0.75rem;\n}\n.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
 .service-card p { margin: 0; color: var(--color-muted); font-size: 0.95rem; }
 
-/* ---------- Visit ---------- */
+/* ---------- Testimonials ---------- */\n.testimonial-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n  gap: 1.25rem;\n}\n.testimonial {\n  background: var(--color-surface);\n  border: 1px solid var(--color-border);\n  border-radius: var(--radius-lg);\n  padding: 1.5rem;\n  margin: 0;\n  box-shadow: var(--shadow);\n}\n.testimonial p { margin: 0 0 0.75rem; color: var(--color-text); font-style: italic; }\n.testimonial cite { color: var(--color-muted); font-size: 0.9rem; font-style: normal; }\n\n/* ---------- Visit ---------- */
 .info-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
