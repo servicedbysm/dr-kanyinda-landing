@@ -142,7 +142,19 @@ a:hover { text-decoration: underline; }
 }
 .narrow h2 { text-align: left; }
 
-/* ---------- Photo placeholder ---------- */\n.about-photo {\n  width: 100%;\n  max-width: 320px;\n  border-radius: var(--radius-lg);\n  margin: 0 auto 1.5rem;\n  display: block;\n  object-fit: cover;\n  aspect-ratio: 3 / 4;\n}\n\n/* ---------- About ---------- */\n.about { padding-top: 2rem; }
+/* ---------- Photo placeholder ---------- */
+.about-photo {
+  width: 100%;
+  max-width: 320px;
+  border-radius: var(--radius-lg);
+  margin: 0 auto 1.5rem;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+}
+
+/* ---------- About ---------- */
+.about { padding-top: 2rem; }
 .about p { color: var(--color-text); margin: 0 0 1rem; }
 .credentials {
   list-style: none;
@@ -180,10 +192,62 @@ a:hover { text-decoration: underline; }
   transition: transform 0.2s ease;
 }
 .service-card:hover { transform: translateY(-3px); }
-.service-img {\n  width: 100%;\n  height: 160px;\n  object-fit: cover;\n  border-radius: var(--radius);\n  margin-bottom: 0.75rem;\n}\n.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
+.service-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 0.75rem;
+}
+.service-card h3 { margin: 0 0 0.5rem; font-size: 1.1rem; }
 .service-card p { margin: 0; color: var(--color-muted); font-size: 0.95rem; }
 
-/* ---------- Testimonials ---------- */\n.testimonial-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n  gap: 1.25rem;\n}\n.testimonial {\n  background: var(--color-surface);\n  border: 1px solid var(--color-border);\n  border-radius: 18px;\n  padding: 1.5rem;\n  margin: 0;\n  box-shadow: var(--shadow);\n  position: relative;\n}\n.testimonial::after {\n  content: \"\";\n  position: absolute;\n  bottom: -10px;\n  left: 24px;\n  border-width: 10px 10px 0 0;\n  border-style: solid;\n  border-color: var(--color-border) transparent transparent transparent;\n}\n.testimonial p { margin: 0 0 0.75rem; color: var(--color-text); font-style: italic; }\n.testimonial cite { color: var(--color-muted); font-size: 0.9rem; font-style: normal; }\n\n/* ---------- Gallery ---------- */\n.gallery-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));\n  gap: 1rem;\n}\n.gallery-item {\n  background: var(--color-soft);\n  border: 1px dashed var(--color-border);\n  border-radius: var(--radius);\n  height: 160px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  color: var(--color-muted);\n  font-size: 0.9rem;\n}\n\n/* ---------- Visit ---------- */
+/* ---------- Testimonials ---------- */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+.testimonial {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  padding: 1.5rem;
+  margin: 0;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.testimonial::after {
+  content: \"\";
+  position: absolute;
+  bottom: -10px;
+  left: 24px;
+  border-width: 10px 10px 0 0;
+  border-style: solid;
+  border-color: var(--color-border) transparent transparent transparent;
+}
+.testimonial p { margin: 0 0 0.75rem; color: var(--color-text); font-style: italic; }
+.testimonial cite { color: var(--color-muted); font-size: 0.9rem; font-style: normal; }
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.gallery-item {
+  background: var(--color-soft);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius);
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+/* ---------- Visit ---------- */
 .info-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -222,7 +286,8 @@ a:hover { text-decoration: underline; }
   .hero { padding: 3.5rem 0 3rem; }
   .section { padding: 3.5rem 0; }
   .brand-name { font-size: 0.95rem; }
-  .header-actions .btn-ghost { display: none; }\n  .info-grid { grid-template-columns: 1fr; }
+  .header-actions .btn-ghost { display: none; }
+  .info-grid { grid-template-columns: 1fr; }
 }
 
 /* Respect reduced motion */
