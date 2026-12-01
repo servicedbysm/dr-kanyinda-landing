@@ -227,7 +227,7 @@ a:hover { text-decoration: underline; }
   border-color: var(--color-border) transparent transparent transparent;
 }
 .testimonial p { margin: 0 0 0.75rem; color: var(--color-text); font-style: italic; }
-.testimonial cite { color: var(--color-muted); font-size: 0.9rem; font-style: normal; }
+.testimonial cite { color: var(--color-muted); font-size: 0.9rem; font-style: normal; }\n.stars { color: #f59e0b; margin: 0 0 0.5rem; font-size: 1.1rem; }
 
 /* ---------- Gallery ---------- */
 .gallery-grid {
